@@ -1,0 +1,12 @@
+services:
+  confirma-antes:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - confirma-dados:/app/data
+    environment:
+      DATABASE_PATH: /app/data/confirma-antes.db
+
+volumes:
+  confirma-dados:
